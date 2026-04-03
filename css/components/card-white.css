@@ -1,0 +1,23 @@
+.card-white{
+	background-color:white;
+	border-radius:5px;
+	box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+	padding:20px;
+	margin:20px 0;
+	transition: transform 0.3 ease, box-shadow 0.3s ease;
+}
+
+.card-white:hover{
+	transform:translateY(-5px);
+	box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.card-white h2{
+	text-align: center;
+	margin:10px 0;
+}
+
+.card-white p{
+	text-align: center;
+	color:#555;
+}
